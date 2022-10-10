@@ -75,6 +75,6 @@ MySQL이 가장 적합하다고 생각되어 사용하게 되었습니다
 
 ### Github
 > 공통 파일 관리를 위하여 깃허브를 이용하였습니다. fork를 통한 방식이아닌 프로젝트 내에서 branch를 나누고<br>
-매일 아침 각자의 브랜치를 최신화하고 스테이지의 메인으로 pull request를 하고 관리하는 방식을 택하였습니다
-또한 이슈관리, 프로젝트 진척도를 위해 Proeject 탭등을 이용하는 등 깃허브를 적극적으로 이용하였습니다
+매일 아침 각자의 브랜치를 최신화하고 스테이지의 메인으로 pull request를 하고 관리하는 방식을 택하였습니다<br>
+또한 이슈관리, 프로젝트 진척도를 위해 Proeject 탭등을 이용하는 등 깃허브를 적극적으로 이용하였습니다<br>
 https://github.com/DS-Pirate/-AIRREVIEW/projects?query=is%3Aopen
